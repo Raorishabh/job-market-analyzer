@@ -39,3 +39,21 @@ Job-Market-Analyzer/
 ├── job_report.pdf     # Sample PDF report
 ├── requirements.txt   # Dependencies
 └── README.md          # Project documentation
+
+⚙️ How to Run
+1. Clone the repo
+git clone https://github.com/your-username/job-market-analyzer.git
+cd job-market-analyzer
+
+2. Install dependencies
+pip install -r requirements.txt
+
+3. Setup MySQL
+CREATE DATABASE job_market;
+
+4. Run the pipeline
+python main.py
+
+🧑‍💻 Author
+LinkedIn: https://www.linkedin.com/in/rishabhyadav003/
+GitHub: Raorishabh
